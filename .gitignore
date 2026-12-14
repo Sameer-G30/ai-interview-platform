@@ -76,3 +76,6 @@ Thumbs.db
 htmlcov/
 # ruff linter's cache directory.
 .ruff_cache/
+
+# Long local build log. The public GitHub page is README.md.
+README.local.md
