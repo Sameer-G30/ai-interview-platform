@@ -185,8 +185,8 @@ npm run build
 ### Login
 ![Login](./assets/Login.png)
 
-### Candidate dashboard
-![Candidate dashboard](./assets/Dashboard.png)
+### Job Posting
+![Recruiter Job Posting](./assets/Posting.png)
 
 ### Resume results
 ![Resume results](./assets/Resume.png)
